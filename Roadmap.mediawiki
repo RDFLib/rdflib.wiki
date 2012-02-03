@@ -1,0 +1,28 @@
+#summary Roadmap for rdflib development
+
+= Introduction =
+
+This document describes the roadmap we would like to follow for future rdflib development. ( See also: [DeveloperGuide] )
+
+For version numbering, we adhere to the [http://semver.org/ SemVer] Semantic Versioning Specification.
+
+== 3.0.x ( http://rdflib.googlecode.com/svn/trunk/ ) ==
+
+We have at long last released rdflib 3.0. Please only commit bug fixes intended for 3.0.x at this time. To see what issue currently remain, look at the open issues for 3.0: http://code.google.com/p/rdflib/issues/list?can=2&q=milestone%3ARelease3.0
+For an upgrade guide from 2.4 see UpgradingToVersion3.
+
+=== SPARQL query support ===
+
+The sparql support has been removed from rdflib proper and is now being developed externally as various plugins. The pure Python SPARQL implementation bits that were in trunk are now in the rdfextras project: 
+
+http://code.google.com/p/rdfextras/
+
+
+== 2.4.x == 
+
+No 2.4.x released are planned at this time. Bug fixes intended for 2.4.x should now go in the 2.4.x branch. There are a few test cases that are not passing at the moment if anyone is up for some bug hunting. The version of nose has been pinned to 0.9.2 in the 2.4.x branch so that we can once again run the test cases without nose tripping up on rdflib's module / class name clash issue.
+
+If you are still using 2.4.X you may consider looking at layercake, a reluctant and friendly form of 2.4:
+
+http://code.google.com/p/python-dlp/wiki/LayerCakePythonDivergence
+
