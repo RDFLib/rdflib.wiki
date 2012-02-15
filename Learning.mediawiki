@@ -1,0 +1,20 @@
+#summary End user documentation for learning how to use rdflib
+
+= Introduction =
+
+The most recent version of rdflib is 3.1.0. Many packaging systems like debian or ubuntu still ship the previous 2.4.X. You can also install 2.4 using easy_install/setup tools. See [UpgradingToVersion3] for a list of differences and required changes.
+
+  * IntroParsing
+  * IntroStore
+
+
+For SPARQL support and other additional features, you need to install [http://code.google.com/p/rdfextras rdfextras].  IntroSparql describes an introduction for SPARQL, for other information on rdfextras check the [http://code.google.com/p/rdfextras  project-page].
+
+
+
+
+[http://readthedocs.org/docs/rdflib/ rdflib latest API Documentation] 
+
+[http://en.wikipedia.org/wiki/RDFLib rdflib Wikipedia Article]
+
+TODO: examples, tutorials, etc
