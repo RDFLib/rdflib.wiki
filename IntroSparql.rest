@@ -8,9 +8,7 @@ Get the Plugin
 ==============
 
 In version 3.X SPARQL is no longer shipped with core RDFLib -
-instead it is now a part of rdfextras: 
-
-http://code.google.com/p/rdfextras/
+instead it is now a part of rdfextras: http://code.google.com/p/rdfextras/
 
 Assuming you have rdfextras installed, you can use SPARQL with 
 RDFLib 3.0 by adding these lines somewhere at the top of your program:
@@ -39,11 +37,11 @@ open an on-disk RDFLib store.
     g.parse("http://bigasterisk.com/foaf.rdf")
     g.parse("http://www.w3.org/People/Berners-Lee/card.rdf")
 
-[LiveJournal produces FOAF data](http://captsolo.net/info/blog_a.php/2007/10/04/foaf_for_social_network_migration)
+`LiveJournal produces FOAF data <http://captsolo.net/info/blog_a.php/2007/10/04/foaf_for_social_network_migration>`_
 for their users, but they seem to use foaf:member_name for
 a person's full name. For this demo, I made foaf:name act as
 a synonym for foaf:member_name (a poor man's one-way 
-[owl:equivalentProperty](http://www.w3.org/TR/owl-ref/#equivalentProperty-def)):
+`owl:equivalentProperty <http://www.w3.org/TR/owl-ref/#equivalentProperty-def>`_):
 
 
 .. code-block::
@@ -127,4 +125,4 @@ Output:
 See Also
 ========
 
-  * [the Graph.query API docs](http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#query)
+The `Graph.query API docs <http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#query>`_

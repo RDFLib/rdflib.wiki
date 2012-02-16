@@ -4,7 +4,7 @@ Introduction to parsing RDF into rdflib graphs
 
 Reading an NTriples file
 ========================
-RDF data has various syntaxes ([xml], [n3], [ntriples], [trix], etc) that you might want to read. The simplest format is `ntriples`. Create the file `demo.nt` in the current directory with these two lines:
+RDF data has various syntaxes (xml, n3, ntriples, trix, etc) that you might want to read. The simplest format is `ntriples`. Create the file `demo.nt` in the current directory with these two lines:
 
 .. code-block:: 
 

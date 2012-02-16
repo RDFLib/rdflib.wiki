@@ -6,11 +6,12 @@ Introduction
 ============
 The most recent version of rdflib is 3.0. Many packaging systems like debian or ubuntu still ship the previous 2.4.X. You can also install 2.4 using easy_install/setup tools.
 
-Version 3.0 reorganised some packages, and moved non-core parts of rdflib to the rdfextras project: http://code.google.com/p/rdfextras/
+Version 3.0 reorganised some packages, and moved non-core parts of rdflib to the `rdfextras project <http://code.google.com/p/rdfextras/>`_
 
 
 Features moved to rdfextras
 ===========================
+
   * SPARQL Support is now in rdfextras
   * The RDF Commandline tools are now in rdfextras
  

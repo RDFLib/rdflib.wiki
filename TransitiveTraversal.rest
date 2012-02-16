@@ -5,11 +5,11 @@ How to use the `transitive_objects` and `transitive_subjects` graph methods
 Formal definition
 =================
 
-[The transitive_objects method](http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#transitive_objects) finds all nodes such that there is a path from
+The `transitive_objects method <http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#transitive_objects>`_ finds all nodes such that there is a path from
 `subject` to one of those nodes using only the `predicate` property in
 the triples.
 
-[The transitive_subjects method](http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#transitive_subjects) is similar; it finds all nodes such that there is a path from the node to the `object` using only the `predicate` property.
+The `transitive_subjects method <http://rdflib.net/rdflib-2.4.0/html/public/rdflib.Graph.Graph-class.html#transitive_subjects>`_ is similar; it finds all nodes such that there is a path from the node to the `object` using only the `predicate` property.
 
 Informal description, with an example
 =====================================

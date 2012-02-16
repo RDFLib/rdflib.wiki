@@ -92,4 +92,4 @@ Even if another "65b983bb397fb71849da910996741752ace8369b"
 document comes in next year, I would still give it the same stable
 subject URI that merges with my existing data.
 
-Inspired by [a discussion on the #foaf IRC channel](http://chatlogs.planetrdf.com/foaf/2008-01-13#T22-56-10)
+Inspired by `a discussion on the #foaf IRC channel <http://chatlogs.planetrdf.com/foaf/2008-01-13#T22-56-10>`_

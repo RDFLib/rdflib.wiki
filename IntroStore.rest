@@ -21,4 +21,4 @@ Through the `rdfextras` package you can use other storage types such as MySQL or
 
 == Old Examples ==
 
-For examples using version 2.4.x check [IntroStore24]
+For examples using version 2.4.x check `IntroStore24 </RDFLib/rdflib/wiki/IntroStore24>`_
