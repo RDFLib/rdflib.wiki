@@ -22,8 +22,7 @@ News
 ----
 * 2012/01/19 - RDFLib 3.2.0 released! Main changes is full Python3 support as well as updated tests and documentation! (See `full changelog <http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG>`_)
 * 2011/03/30 - We moved from SVN to Mercurial. Tags and the trunk was converted with full history, **BUT BRANCHES NOT**. If you need anything that was not converted, the SVN repository is still there at the same location, but please do not commit any new stuff there! 
-* 2011/03/21 - RDFLib 3.1 released! (
-`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
+* 2011/03/21 - RDFLib 3.1 released! (`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
 
 RDFLib wiki
 -----------
