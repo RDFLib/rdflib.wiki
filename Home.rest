@@ -38,11 +38,10 @@ __ /RDFLib/rdflib/wiki/FAQ
 
 RDFLib 3.X quick introductions
 ------------------------------
-* `IntroParsing1`__ Introduction to parsing RDF into RDFLib Graphs
-* `IntroParsing2`__ Introduction to parsing RDF into RDFLib graphs
-* `IntroSparql`__ Introduction to using SPARQL to query an RDFLib graph
-* `IntroStore`__ Simple example of using Sleepycat as a triple store with RDFLib
-* `UpgradingToVersion3`__ Changes to RDFLib made from v2.4.X to v3.0
+* `Introduction`__ to parsing RDF into RDFLib graphs
+* `Introduction`__ to using SPARQL to query an RDFLib graph
+* `Simple example`__ of using Sleepycat as a triple store with RDFLib
+* `Changes to RDFLib`__  made from v2.4.X to v3.0
 
 __ /RDFLib/rdflib/wiki/Introparsing1
 __ /RDFLib/rdflib/wiki/IntroParsing
@@ -52,10 +51,10 @@ __ /RDFLib/rdflib/wiki/UpgradingToVersion3
 
 RDFLib 2.4.X quick introductions 
 --------------------------------
-* `IntroStore24`__ Introduction to parsing RDF into RDFLib graphs
-* `IntroMySQLStore`__ Simple example of using MySQL as a triple store with RDFLib
-* `SQL_Backend`__ Overview of using MySQL or PostgreSQL as a triple store.
-* `SetupOnWindows`__ Instructions for setting up RDFLib/Python 2.4 on Windows
+* `Introduction `__ to parsing RDF into RDFLib graphs
+* `Simple example`__ of using MySQL as a triple store with RDFLib
+* `Overview`__ of using MySQL or PostgreSQL as a triple store.
+* `Instructions`__ for setting up RDFLib/Python 2.4 on Windows
 
 __ /RDFLib/rdflib/wiki/IntroStore24
 __ /RDFLib/rdflib/wiki/IntroMySQLStore
@@ -64,8 +63,8 @@ __ /RDFLib/rdflib/wiki/SetupOnWindows
 
 More specialised topics
 -----------------------
-* `ExampleFoafSmushing`__ filter a graph by normalizing all foaf persons into URIs based on their mbox_sha1sum
-* `TransitiveTraversal`__ How to use the `transitive_objects` and `transitive_subjects` graph methods
+* `Example foaf smushing`__ filter a graph by normalizing all foaf persons into URIs based on their mbox_sha1sum
+* `Transitive traversal`__ How to use the `transitive_objects` and `transitive_subjects` graph methods
 
 __ /RDFLib/rdflib/wiki/ExampleFoafSmushing
 __ /RDFLib/rdflib/wiki/TransitiveTraversal
