@@ -4,9 +4,7 @@ Introduction to parsing RDF into rdflib graphs
 
 Reading an NTriples file
 ========================
-RDF data has various syntaxes (xml, n3, ntriples, trix, etc) that you might want to read. The simplest format is `ntriples`. Create the file `demo.nt` in the current directory with these two lines:
-
-.. code-block:: 
+RDF data has various syntaxes (xml, n3, ntriples, trix, etc) that you might want to read. The simplest format is `ntriples`. Create the file `demo.nt` in the current directory with these two lines::
 
     <http://bigasterisk.com/foaf.rdf#drewp> \
         <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> \
@@ -15,9 +13,7 @@ RDF data has various syntaxes (xml, n3, ntriples, trix, etc) that you might want
         <http://example.com/says> \
         "Hello world" .
 
-In an interactive python interpreter, try this:
-
-.. code-block:: 
+In an interactive python interpreter, try this::
 
     >>> import rdflib
     >>> g = rdflib.Graph()
@@ -38,8 +34,6 @@ The final lines show how RDFLib represents the two statements in the file. The s
 Reading remote graphs
 =====================
 Reading graphs from the net is just as easy::
-
-.. code-block:: 
 
     >>> g.parse("http://bigasterisk.com/foaf.rdf")
     >>> len(g)

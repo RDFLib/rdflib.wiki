@@ -15,9 +15,7 @@ Features moved to rdfextras
   * SPARQL Support is now in rdfextras
   * The RDF Commandline tools are now in rdfextras
  
-To make use of these features, install rdfextras, and then register the plugins you need: 
-
-.. code-block:: 
+To make use of these features, install rdfextras, and then register the plugins you need::
 
     rdflib.plugin.register('sparql', rdflib.query.Processor,
                            'rdfextras.sparql.processor', 'Processor')

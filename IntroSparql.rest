@@ -11,9 +11,7 @@ In version 3.X SPARQL is no longer shipped with core RDFLib -
 instead it is now a part of rdfextras: http://code.google.com/p/rdfextras/
 
 Assuming you have rdfextras installed, you can use SPARQL with 
-RDFLib 3.0 by adding these lines somewhere at the top of your program:
-
-.. code-block::
+RDFLib 3.0 by adding these lines somewhere at the top of your program::
 
     import rdflib
     rdflib.plugin.register(
@@ -27,10 +25,7 @@ Create an RDFLib Graph
 ======================
 
 You might parse some files into a new graph ([IntroParsing]) or
-open an on-disk RDFLib store.
-
-
-.. code-block::
+open an on-disk RDFLib store::
 
     from rdflib import Graph
     g = Graph()
@@ -41,10 +36,8 @@ open an on-disk RDFLib store.
 for their users, but they seem to use foaf:member_name for
 a person's full name. For this demo, I made foaf:name act as
 a synonym for foaf:member_name (a poor man's one-way 
-`owl:equivalentProperty <http://www.w3.org/TR/owl-ref/#equivalentProperty-def>`_):
+`owl:equivalentProperty <http://www.w3.org/TR/owl-ref/#equivalentProperty-def>`_)::
 
-
-.. code-block::
 
     from rdflib import Namespace
     FOAF = Namespace("http://xmlns.com/foaf/0.1/")
@@ -56,7 +49,7 @@ a synonym for foaf:member_name (a poor man's one-way
 Run a Query
 ===========
 
-.. code-block::
+Such as::
 
     qstr = """\
     SELECT ?aname ?bname 
@@ -74,8 +67,6 @@ Run a Query
 
 The results are tuples of values in the same order as your 
 SELECT arguments::
-
-.. code-block::
 
     Timothy Berners-Lee knows Edd Dumbill
     Timothy Berners-Lee knows Jennifer Golbeck
@@ -102,9 +93,7 @@ Bindings
 
 As with SQL queries, it's common to run the same query many
 times with only a few terms changing. RDFLib calls this 
-`initBindings`:
-
-.. code-block::
+`initBindings`::
 
     from rdflib import URIRef
     FOAF = Namespace("http://xmlns.com/foaf/0.1/")
@@ -115,9 +104,7 @@ times with only a few terms changing. RDFLib calls this
             initNs=ns, initBindings={'?p' : drew}):
         print row
 
-Output:
-
-.. code-block::
+Output::
 
     (rdflib.term.Literal('Drew Perttula', language=None, datatype=None),)
 

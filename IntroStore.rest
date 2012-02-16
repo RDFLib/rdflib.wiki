@@ -2,10 +2,10 @@
 Simple example of using Sleepycat as a triple store with RDFLib
 ===============================================================
 
-Default Option
-==============
+Using the default options
+=========================
 
-.. code-block::
+Simply::
 
     from rdflib import Graph
     g = rdflib.Graph(store='Sleepycat')
@@ -19,6 +19,7 @@ RDFExtras Option
 
 Through the `rdfextras` package you can use other storage types such as MySQL or PostgreSQL and others. Have a look at http://readthedocs.org/docs/rdfextras/en/latest/store/index.html
 
-== Old Examples ==
+Old Examples
+============
 
 For examples using version 2.4.x check `IntroStore24 </RDFLib/rdflib/wiki/IntroStore24>`_
