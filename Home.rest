@@ -56,7 +56,7 @@ They are up-to-date wrt. to the latest state of the source repositories.
 
 Read about `Learning RDFLib </RDFLib/rdflib/wiki/Learning>`_ here in this wiki.
 
-See also the `RDFLib homepage <http://github.com/RDFLib>`_ for more information on installing and learning RDFLib.
+See also the `RDFLib homepage <http://github.com/RDFLib/rdflib>`_ for more information on installing and learning RDFLib.
 
 Related Projects
 -----------------
