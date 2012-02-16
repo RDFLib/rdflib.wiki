@@ -17,7 +17,7 @@ RDFLib wiki
 
 RDFLib 3.X quick introductions
 ------------------------------
-* [IntroParsing1](/RDFLib/rdflib/wiki/Introduction-to-parsing-RDF-with-RDFLib) Introduction to parsing RDF into RDFLib Graphs
+* [IntroParsing1](/RDFLib/rdflib/wiki/Introparsing1) Introduction to parsing RDF into RDFLib Graphs
 * [IntroParsing2](/RDFLib/rdflib/wiki/IntroParsing) Introduction to parsing RDF into RDFLib graphs
 * [IntroSparql](/RDFLib/rdflib/wiki/IntroSparql) Introduction to using SPARQL to query an RDFLib graph
 * [IntroStore](/RDFLib/rdflib/wiki/IntroStore) Simple example of using Sleepycat as a triple store with RDFLib
