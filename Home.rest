@@ -2,72 +2,52 @@
 RDFLib GitHub wiki Home page
 ============================
 
-RDFLib is a `Python`__ library for working with `RDF`__, a simple yet powerful language for representing information.
+RDFLib is a `Python <http://python.org/>`_ library for working with 
+`RDF <http://www.w3.org/RDF>`_, a simple yet powerful language for 
+representing information.
 
-__ http://python.org/
-__ http://www.w3.org/RDF
+The library contains parsers and serializers for 
+`RDF/XML <http://www.w3.org/TR/rdf-syntax-grammar/>`_, 
+`N3 <http://www.w3.org/DesignIssues/Notation3>`_, 
+`NTriples <http://www.w3.org/TR/rdf-testcases/#ntriples>`_, 
+`Turtle <http://www.dajobe.org/2004/01/turtle/>`_, 
+`TriX <http://swdev.nokia.com/trix/trix.html>`_ and 
+`RDFa <http://www.w3.org/2006/07/SWD/RDFa/syntax/>`_.
 
-The library contains parsers and serializers for `RDF/XML`__, `N3`__, 
-`NTriples`__, `Turtle`__, `TriX`__ and `RDFa`__. The library presents a 
-Graph interface which can be backed by any one of a number of store
-implementations including: memory, MySQL, SQLite, Sleepycat and ZODB.
-
-__ http://www.w3.org/TR/rdf-syntax-grammar/
-__ http://www.w3.org/DesignIssues/Notation3
-__ http://www.w3.org/TR/rdf-testcases/#ntriples
-__ http://www.dajobe.org/2004/01/turtle/
-__ http://swdev.nokia.com/trix/trix.html
-__ http://www.w3.org/2006/07/SWD/RDFa/syntax/
+The library presents a Graph interface which can be backed by any
+one of a number of store implementations including: memory, MySQL,
+SQLite, Sleepycat and ZODB.
 
 News
 ----
-* 2012/01/19 - RDFLib 3.2.0 released! Main changes is full Python3 support as well as updated tests and documentation! (See `full changelog`__)
+* 2012/01/19 - RDFLib 3.2.0 released! Main changes is full Python3 support as well as updated tests and documentation! (See `full changelog <http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG>`_)
 * 2011/03/30 - We moved from SVN to Mercurial. Tags and the trunk was converted with full history, **BUT BRANCHES NOT**. If you need anything that was not converted, the SVN repository is still there at the same location, but please do not commit any new stuff there! 
-* 2011/03/21 - RDFLib 3.1 released! (`Changelog`__)
-
-__ http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG
-__ http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG
+* 2011/03/21 - RDFLib 3.1 released! (
+`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
 
 RDFLib wiki
 -----------
-* `Home`__ Home page
-* `FAQ`__ Frequently Asked Questions about using RDFLib
-
-__ /RDFLib/rdflib/wiki
-__ /RDFLib/rdflib/wiki/FAQ
+* `Home </RDFLib/rdflib/wiki>`_ Home page
+* `FAQ </RDFLib/rdflib/wiki/FAQ>`_ Frequently Asked Questions about using RDFLib
 
 RDFLib 3.X quick introductions
 ------------------------------
-* `Introduction`__ to parsing RDF into RDFLib graphs
-* `Introduction`__ to using SPARQL to query an RDFLib graph
-* `Simple example`__ of using Sleepycat as a triple store with RDFLib
-* `Changes to RDFLib`__  made from v2.4.X to v3.0
-
-__ /RDFLib/rdflib/wiki/Introparsing1
-__ /RDFLib/rdflib/wiki/IntroParsing
-__ /RDFLib/rdflib/wiki/IntroSparql
-__ /RDFLib/rdflib/wiki/IntroStore
-__ /RDFLib/rdflib/wiki/UpgradingToVersion3
+* `Introduction </RDFLib/rdflib/wiki/IntroParsing>`_ to parsing RDF into RDFLib graphs
+* `Introduction </RDFLib/rdflib/wiki/IntroSparql>`_ to using SPARQL to query an RDFLib graph
+* `Simple example </RDFLib/rdflib/wiki/IntroStore>`_ of using Sleepycat as a triple store with RDFLib
+* `Changes to RDFLib </RDFLib/rdflib/wiki/UpgradingToVersion3>`_  made from v2.4.X to v3.0
 
 RDFLib 2.4.X quick introductions 
 --------------------------------
-* `Introduction `__ to parsing RDF into RDFLib graphs
-* `Simple example`__ of using MySQL as a triple store with RDFLib
-* `Overview`__ of using MySQL or PostgreSQL as a triple store.
-* `Instructions`__ for setting up RDFLib/Python 2.4 on Windows
-
-__ /RDFLib/rdflib/wiki/IntroStore24
-__ /RDFLib/rdflib/wiki/IntroMySQLStore
-__ /RDFLib/rdflib/wiki/SQL_Backend
-__ /RDFLib/rdflib/wiki/SetupOnWindows
+* `Introduction </RDFLib/rdflib/wiki/IntroStore24>`_ to parsing RDF into RDFLib graphs
+* `Simple example </RDFLib/rdflib/wiki/IntroMySQLStore>`_ of using MySQL as a triple store with RDFLib
+* `Overview </RDFLib/rdflib/wiki/SQL_Backend>`_ of using MySQL or PostgreSQL as a triple store.
+* `Instructions </RDFLib/rdflib/wiki/SetupOnWindows>`_ for setting up RDFLib/Python 2.4 on Windows
 
 More specialised topics
 -----------------------
-* `Example foaf smushing`__ filter a graph by normalizing all foaf persons into URIs based on their mbox_sha1sum
-* `Transitive traversal`__ How to use the `transitive_objects` and `transitive_subjects` graph methods
-
-__ /RDFLib/rdflib/wiki/ExampleFoafSmushing
-__ /RDFLib/rdflib/wiki/TransitiveTraversal
+* `Example foaf smushing </RDFLib/rdflib/wiki/ExampleFoafSmushing>`_ filter a graph by normalizing all foaf persons into URIs based on their mbox_sha1sum
+* `Transitive traversal </RDFLib/rdflib/wiki/TransitiveTraversal>`_ How to use the `transitive_objects` and `transitive_subjects` graph methods
 
 End Users
 ---------
