@@ -26,7 +26,7 @@ To make use of these features, install rdfextras, and then register the plugins 
 Unstable features that were removed
 ===================================
 
- The RDBMS back stores (MySQL/PostgreSQL) were remove, but are in the process of being moved to rdfextras. The Redland, SQLite and ZODB stores were all removed. 
+ The RDBMS back stores (MySQL/PostgreSQL) were removed, but are in the process of being moved to rdfextras. The Redland, SQLite and ZODB stores were all removed. 
 
 Packages/Classes that were renamed
 ==================================
