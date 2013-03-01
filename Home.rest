@@ -11,15 +11,19 @@ The library contains parsers and serializers for
 `N3 <http://www.w3.org/DesignIssues/Notation3>`_, 
 `NTriples <http://www.w3.org/TR/rdf-testcases/#ntriples>`_, 
 `Turtle <http://www.dajobe.org/2004/01/turtle/>`_, 
-`TriX <http://swdev.nokia.com/trix/trix.html>`_ and 
-`RDFa <http://www.w3.org/2006/07/SWD/RDFa/syntax/>`_.
+`TriX <http://swdev.nokia.com/trix/trix.html>`_,
+`RDFa <http://www.w3.org/2006/07/SWD/RDFa/syntax/>`_ and 
+`Microdata <http://www.w3.org/html/wg/drafts/microdata/master/>`_.
 
 The library presents a Graph interface which can be backed by any
-one of a number of store implementations including: memory, MySQL,
-SQLite, Sleepycat and ZODB.
+one of a number of store implementations including: memory and Sleepycat/BerkeleyDB. 
+With extension projects, stores based on MySQL, SQLite, remote SPARQL Endpoints, etc. are also possible. 
 
 News
 ----
+* 2013/03/01 - RDFLib 3.4.0 released - structured data in HTML parsers added. 
+* 2012/10/10 - RDFLib 3.2.3 released
+* 2012/09/25 - RDFLib 3.2.2 released! Maintenance release.
 * 2012/01/19 - RDFLib 3.2.0 released! Main changes is full Python3 support as well as updated tests and documentation! (See `full changelog <http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG>`_)
 * 2011/03/30 - We moved from SVN to Mercurial. Tags and the trunk was converted with full history, **BUT BRANCHES NOT**. If you need anything that was not converted, the SVN repository is still there at the same location, but please do not commit any new stuff there! 
 * 2011/03/21 - RDFLib 3.1 released! (`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
