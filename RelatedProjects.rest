@@ -4,12 +4,19 @@ Related projects
 
 RDFLib provides a core RDF processing library that can be used
 in other libraries and projects. This page lists related
-software projects and tools that use rdflib in some form:
+software projects and tools that use rdflib in some form. 
 
-`rdfextras <http://code.google.com/p/rdfextras/>`_ contains a
+The `GitHub RDFLib Organisation <https://github.com/RDFLib>`_ hosts many rdflib extension projects.
+
+`rdflib-sparql <https://github.com/RDFLib/rdflib-sparql>`_ contains a SPARQL 1.1 Query and Update engine for RDFLib
+
+`rdflib-mysql <https://github.com/RDFLib/rdflib-mysql`_ contains a store implementation on top of MySQL. 
+
+`rdflib-leveldb <https://github.com/RDFLib/rdflib-leveldb`_ contains a store implementation on top of Google's LevelDB key-value store. 
+
+`rdfextras <http://code.google.com/p/rdfextras/>`_ contains the old
 SPARQL engine for rdflib as well as several other plugins that
 were removed from core when moving to 3.0
-
 
 `FuXi <http://code.google.com/p/fuxi/>`_ - a bi-directional
 logical reasoning system for the semantic web
