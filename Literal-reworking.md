@@ -76,7 +76,7 @@ False
 ```
 
 ## Your literals will be normalised according to datatype
-If you care about the exact lexical representation of a literal, and not just the value. Either set ```rdflib.NORMALIZE_LITERALS``` to True before creating your literal, or pass ```normalize=False``` to the Literal constructor
+If you care about the exact lexical representation of a literal, and not just the value. Either set ```rdflib.NORMALIZE_LITERALS``` to ```False``` before creating your literal, or pass ```normalize=False``` to the Literal constructor
 
 ## Ordering of literals and nodes has changed
 
