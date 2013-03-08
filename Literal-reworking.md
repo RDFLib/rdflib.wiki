@@ -8,6 +8,16 @@ Hopefully, the changes will not affect very many users of RDFLib, but this page 
 
 The by far biggest problem was that in the pre 4.0 handling of Datatyped Literals, ```__hash__``` and ```__eq___``` were not consistent, i.e. 
 
+```py
+>>> Literal(2.5) == Literal("2.50",datatype=XSD.float)
+True
+>>> hash(Literal(2.5)) == hash(Literal("2.50",datatype=XSD.float))
+```
+
+This is __very bad__, and would lead to literals not working probably with data-structures such as sets and dicts. 
+
+Also, the old way tried to support equality and comparisons between typed Literals and python objects directly, which was convenient in some cases, but inconsistent and confusing in others.
+
 # What is new?
 
 All comparisons methods for literals have been reworking to be in line with the SPARQL 1.1 spec, which in turn builds in XPath and XML Schema. The nitty-gritty details:
