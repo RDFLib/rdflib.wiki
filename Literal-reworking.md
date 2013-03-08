@@ -12,6 +12,7 @@ The by far biggest problem was that in the pre 4.0 handling of Datatyped Literal
 >>> Literal(2.5) == Literal("2.50",datatype=XSD.float)
 True
 >>> hash(Literal(2.5)) == hash(Literal("2.50",datatype=XSD.float))
+False
 ```
 
 This is __very bad__, and would lead to literals not working probably with data-structures such as sets and dicts. 
