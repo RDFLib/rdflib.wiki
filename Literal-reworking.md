@@ -10,9 +10,9 @@ The by far biggest problem was that in the pre 4.0 handling of Datatyped Literal
 
 # What is new?
 
-All comparisons methods for literals have been reworking to be in line with the SPARQL 1.1 spec, which in turn builds in XPath and XML Schema:
+All comparisons methods for literals have been reworking to be in line with the SPARQL 1.1 spec, which in turn builds in XPath and XML Schema. The nitty-gritty details:
 
-* Node equality according to ```__eq__ / ==``` are done according to the [SPARQL sameTerm  function](http://www.w3.org/TR/sparql11-query/#func-sameTerm), which refers to Section 6.5.1 of the RDF Abstract Syntax](http://www.w3.org/TR/rdf-concepts/#section-Literal-Equality)
+* Node equality according to ```__eq__ / ==``` are done according to the [SPARQL sameTerm  function](http://www.w3.org/TR/sparql11-query/#func-sameTerm), which refers to [Section 6.5.1 of the RDF Abstract Syntax](http://www.w3.org/TR/rdf-concepts/#section-Literal-Equality). ```__hash___``` is naturally consistent with equals. 
 
 * A new method ```Node.eq``` does comparison according to: [SPARQL RDF-Term equal (=)](http://www.w3.org/TR/sparql11-query/#func-RDFterm-equal) - i.e. value-based comparison, as defined in [the RDF Abstract Syntax 6.5.2](http://www.w3.org/TR/rdf-concepts/#section-Literal-Value)
 
@@ -27,7 +27,7 @@ Literal("1", datatype=XSD.integer)
 Literal("0.0", datatype=XSD.double)
 ```
 
-The flag is either set globally as ```rdflib.NORMALIZE_LITERALS``` or as a keyword argument to ```Literal.__new__```.
+The flag is either set globally as ```rdflib.NORMALIZE_LITERALS``` or as a keyword argument to ```Literal.__new__```. Normalization is enabled by default. 
 
 * Only semi-related, the Literal class also defines operators for arithmetic, ```+, -, /, *, ~, ... ```. This now return Literals, rather than whatever Python feels like, allowing us to do: 
 
@@ -64,7 +64,12 @@ False
 
 ```
 
-## Ordering of literals and nodes has changed. 
+## Your literals will be normalised according to datatype
+If you care about the exact lexical representation of a literal, and not just the value. Either set ```rdflib.NORMALIZE_LITERALS``` to True before creating your literal, or pass ```normalize=False``` to the Literal constructor
+
+## Ordering of literals and nodes has changed
+
+...
 
 ## Custom mapping of datatypes to python objects 
 You can add new mappings of datatype URIs to python objects using the ```rdflib.term.bind``` method. 
