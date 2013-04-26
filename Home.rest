@@ -32,11 +32,9 @@ RDFLib wiki
 -----------
 * `Home </RDFLib/rdflib/wiki>`_ Home page
 * `FAQ </RDFLib/rdflib/wiki/FAQ>`_ Frequently Asked Questions about using RDFLib
-
-RDFLib 3.X quick introductions
-------------------------------
-* `Introduction </RDFLib/rdflib/wiki/IntroParsing>`_ to parsing RDF into RDFLib graphs
+* `Changes to the handling of Literals </RDFLib/rdflib/wiki/Literal-reworking>`_ made from v3.4 to v4.0
 * `Changes to RDFLib </RDFLib/rdflib/wiki/UpgradingToVersion3>`_  made from v2.4.X to v3.0
+
 
 More specialised topics
 -----------------------
@@ -48,7 +46,7 @@ End Users
 General documentation and API docs are on `ReadTheDocs <http://readthedocs.org/docs/rdflib/>`_
 They are up-to-date wrt. to the latest state of the source repositories.
 
-Read about `Learning RDFLib </RDFLib/rdflib/wiki/Learning>`_ here in this wiki.
+Have a look at the examples: </RDFLib/rdflib/tree/master/examples>
 
 See also the `RDFLib homepage <http://github.com/RDFLib/rdflib>`_ for more information on installing and learning RDFLib.
 
@@ -66,4 +64,3 @@ Discuss
 There is a #redfoot irc channel on irc.freenode.net for anyone who wants to chat about RDFLib or redfoot. See `freenode <http://freenode.net/>`_ for more information.
 
 There is also a Google group that is used as a `mailing list <http://groups.google.com/group/rdflib-dev>`_
-
