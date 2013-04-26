@@ -4,7 +4,7 @@ First of all, this all looks very complicated, but rest assured, the changes are
 
 Hopefully, the changes will not affect very many users of RDFLib, but this page collects the details of what was changed and has a list of any changes required in code using RDFLib. 
 
-# Why were backwards incomaptible changes introduced? 
+# Why were backwards incompatible changes introduced? 
 
 The by far biggest problem was that in the pre 4.0 handling of Datatyped Literals, ```__hash__``` and ```__eq___``` were not consistent, i.e. 
 
