@@ -36,16 +36,7 @@ RDFLib wiki
 RDFLib 3.X quick introductions
 ------------------------------
 * `Introduction </RDFLib/rdflib/wiki/IntroParsing>`_ to parsing RDF into RDFLib graphs
-* `Introduction </RDFLib/rdflib/wiki/IntroSparql>`_ to using SPARQL to query an RDFLib graph
-* `Simple example </RDFLib/rdflib/wiki/IntroStore>`_ of using Sleepycat as a triple store with RDFLib
 * `Changes to RDFLib </RDFLib/rdflib/wiki/UpgradingToVersion3>`_  made from v2.4.X to v3.0
-
-RDFLib 2.4.X quick introductions 
---------------------------------
-* `Introduction </RDFLib/rdflib/wiki/IntroStore24>`_ to parsing RDF into RDFLib graphs
-* `Simple example </RDFLib/rdflib/wiki/IntroMySQLStore>`_ of using MySQL as a triple store with RDFLib
-* `Overview </RDFLib/rdflib/wiki/SQL_Backend>`_ of using MySQL or PostgreSQL as a triple store.
-* `Instructions </RDFLib/rdflib/wiki/SetupOnWindows>`_ for setting up RDFLib/Python 2.4 on Windows
 
 More specialised topics
 -----------------------
