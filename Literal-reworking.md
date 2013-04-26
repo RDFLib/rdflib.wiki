@@ -80,7 +80,15 @@ If you care about the exact lexical representation of a literal, and not just th
 
 ## Ordering of literals and nodes has changed
 
-...
+Comparing literals with <, >, <=, >= now work same as in SPARQL filter expressions. 
+
+Greater-than/less-than ordering comparisons are also done in value space, when compatible datatypes are used.
+Incompatible datatypes are ordered by DT, or by lang-tag.
+For other nodes the ordering is None < BNode < URIRef < Literal
+
+Any comparison with non-rdflib Node are "NotImplemented"
+In PY2.X some stable order will be made up by python.
+In PY3 this is an error.
 
 ## Custom mapping of datatypes to python objects 
 You can add new mappings of datatype URIs to python objects using the ```rdflib.term.bind``` method. 
