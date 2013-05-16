@@ -21,6 +21,7 @@ With extension projects, stores based on MySQL, SQLite, remote SPARQL Endpoints,
 
 News
 ----
+* 2013/05/16 - RDFLib 4.0 released - adds SPARQL 1.1 support and much more!
 * 2013/03/01 - RDFLib 3.4.0 released - structured data in HTML parsers added. 
 * 2012/10/10 - RDFLib 3.2.3 released
 * 2012/09/25 - RDFLib 3.2.2 released! Maintenance release.
