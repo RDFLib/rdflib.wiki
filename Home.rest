@@ -21,6 +21,7 @@ With extension projects, stores based on MySQL, SQLite, remote SPARQL Endpoints,
 
 News
 ----
+* 2013/05/22 - RDFLib 4.0.1 released - fixing some bugs that snuck into 4.0
 * 2013/05/16 - RDFLib 4.0 released - adds SPARQL 1.1 support and much more!
 * 2013/03/01 - RDFLib 3.4.0 released - structured data in HTML parsers added. 
 * 2012/10/10 - RDFLib 3.2.3 released
@@ -28,19 +29,6 @@ News
 * 2012/01/19 - RDFLib 3.2.0 released! Main changes is full Python3 support as well as updated tests and documentation! (See `full changelog <http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG>`_)
 * 2011/03/30 - We moved from SVN to Mercurial. Tags and the trunk was converted with full history, **BUT BRANCHES NOT**. If you need anything that was not converted, the SVN repository is still there at the same location, but please do not commit any new stuff there! 
 * 2011/03/21 - RDFLib 3.1 released! (`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
-
-RDFLib wiki
------------
-* `Home </RDFLib/rdflib/wiki>`_ Home page
-* `FAQ </RDFLib/rdflib/wiki/FAQ>`_ Frequently Asked Questions about using RDFLib
-* `Changes to the handling of Literals </RDFLib/rdflib/wiki/Literal-reworking>`_ made from v3.4 to v4.0
-* `Changes to RDFLib </RDFLib/rdflib/wiki/UpgradingToVersion3>`_  made from v2.4.X to v3.0
-
-
-More specialised topics
------------------------
-* `Example foaf smushing </RDFLib/rdflib/wiki/ExampleFoafSmushing>`_ filter a graph by normalizing all foaf persons into URIs based on their mbox_sha1sum
-* `Transitive traversal </RDFLib/rdflib/wiki/TransitiveTraversal>`_ How to use the `transitive_objects` and `transitive_subjects` graph methods
 
 End Users
 ---------
@@ -53,7 +41,7 @@ Many `related projects </RDFLib/rdflib/wiki/RelatedProjects>`_ exist that provid
 
 RDFLib Development
 ------------------
-See the `Roadmap for RDFLib development </RDFLib/rdflib/wiki/Roadmap>`_  and the `Developer Guide <https://rdflib.readthedocs.org/en/latest/developers.html>`_, a guide for RDFLib developers to follow.
+See the `Developer Guide <https://rdflib.readthedocs.org/en/latest/developers.html>`_, a guide for RDFLib developers to follow.
 
 Discuss
 -------
