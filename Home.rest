@@ -53,7 +53,7 @@ Many `related projects </RDFLib/rdflib/wiki/RelatedProjects>`_ exist that provid
 
 RDFLib Development
 ------------------
-See the `Roadmap for RDFLib development </RDFLib/rdflib/wiki/Roadmap>`_  and the `Developer Guide </RDFLib/rdflib/wiki/Roadmap>`_, a guide for RDFLib developers to follow.
+See the `Roadmap for RDFLib development </RDFLib/rdflib/wiki/Roadmap>`_  and the `Developer Guide <https://rdflib.readthedocs.org/en/latest/developers.html>`_, a guide for RDFLib developers to follow.
 
 Discuss
 -------
