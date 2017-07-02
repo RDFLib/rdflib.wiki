@@ -18,9 +18,6 @@ The `GitHub RDFLib Organisation <https://github.com/RDFLib>`_ hosts many rdflib 
 SPARQL engine for rdflib as well as several other plugins that
 were removed from core when moving to 3.0
 
-`FuXi <http://code.google.com/p/fuxi/>`_ - a bi-directional
-logical reasoning system for the semantic web
-
 `surfrdf <http://code.google.com/p/surfrdf/>`_ - SuRF is a
 Python library for working with RDF data in an object-oriented way.
 
@@ -40,6 +37,7 @@ Archive
 =======
 Projects that have not seen updates for over a year:
 
+* `FuXi <http://code.google.com/p/fuxi/>`_ - a bi-directional logical reasoning system for the semantic web
 * `Oort <http://purl.org/oort/>`_ - a toolkit for accessing RDF graphs as plain objects
 * `RDFAlchemy <http://pypi.python.org/pypi/RDFAlchemy/0.2b2dev-r106>`_ - RDFAlchemy is an abstraction layer, allowing Python developers to use familiar dot notation to access and update an RDF triplestore.
 * `rdfshow <http://code.google.com/p/rdfshow/>`_ - RDFshow takes an RDF graph and applies a set of user-provided templates to produce a text file.
