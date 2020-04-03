@@ -41,7 +41,7 @@
     - Geosemantics WG
         - TODO: nicholascar to email OGC lists
 - GitHub projects downstream from rdflib
-    - TODO: nichoalscar to contact all repo owners via script
+    - TODO: nichoalscar to contact all GitHub repo owners via script
 
 ### What do we want to tell people?
 - 5.0.0 is out
@@ -53,7 +53,7 @@
   
 #### Email content
 
-===============
+```
 Dear rdflib users,
 
 5.0.0 is realeased!
@@ -97,19 +97,34 @@ These changes are being introduced to both reduce the maintenance burden for rdf
 
 The full list of proposed changes for 6.0.0 will be presented and discussed on the rdflib GitHub and rdflib-dev mailing list well before the release.
 
+We want to thank Jörn and Gunnar
+
 Yours faithfully,
 
 Natanael, Ahsley & Nick
 rdflib Maintainers
-===============
+```
 
 ## Open Issues/5.0.0
 - Do we want to do release candidates
 - What to do with the 5.0.0 milestone (https://github.com/RDFLib/rdflib/milestone/2)
+- Release candidate soon
+- 5.0.0 release 2 weeks after RC
+
+```
+Dear rdflib community,
+
+We have just released a 5.0.0 Release Candidate which we plan to make the full 5.0.0 release in 2 weeks from now. Please test this RC and let us know about any bugs you experience.
+
+Yours faithfully,
+
+rdflib Maintainers
+Natanael, Nick & Ashley
+```
 
 ## Documentation
 
-Should be automatically updated once the 5.0.0 branch is created.
+Should be automatically updated on readtehdocs once the 5.0.0 branch is created.
 "Upgrading from RDFLib version 4.X to 5.X" will be filled by ashleysommer with changed obvious during the creation of the CHANGELOG. Once 5.0.0 is out, this should evolve when people report problems.
 
 
@@ -118,7 +133,10 @@ Should be automatically updated once the 5.0.0 branch is created.
 - white_gecko to find out about APT/YUM releases
 - white_gecko to email rdflib-dev mailing list
 - white_gecko to email semantic web mailing list
+- white_gecko to twitter
 - nicholascar to email ISWC list
 - nicholascar to email W3C lists
 - nicholascar to email OGC lists
-- nichoalscar to contact all repo owners via script
+- nichoalscar to contact all GitHub repo owners via script
+- nichoalscar check readthedocs
+- ashleysommer create changelog and fill in "Upgrading from RDFLib version 4.X to 5.X"
