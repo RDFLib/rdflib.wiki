@@ -6,7 +6,7 @@ Please test this RC and let us know about any bugs you experience by raising iss
 
 Yours faithfully,
 
-rdflib Maintainers:
+rdflib Maintainers:  
 Natanael, Nick & Ashley
 
 [1] https://pypi.org/project/rdflib/#history 
