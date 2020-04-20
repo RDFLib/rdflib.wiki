@@ -37,7 +37,7 @@ The next major release is intended to be 6.0.0 at the end of June this year, so 
 - improved Blank Node handling
 - new Stores (HDT)
 
-The full list of proposed changes for 6.0.0 will be presented and discussed on the RDFlib GitHub and rdflib-dev mailing list well before the release.
+The full list of proposed changes for 6.0.0 will be presented and discussed on the RDFlib GitHub and rdflib-dev mailing list well before the release. Get involved on the rdflib-dev mailing list: https://groups.google.com/group/rdflib-dev
 
 We want to thank Jörn and Gunnar, the long-time maintainers of RDFlib, for getting us up to a v5.0.0!
 
