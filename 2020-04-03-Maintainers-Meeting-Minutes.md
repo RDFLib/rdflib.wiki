@@ -74,8 +74,8 @@ Should be automatically updated on readtehdocs once the 5.0.0 branch is created.
 - white_gecko to email semantic web mailing list
 - white_gecko to twitter
 - nicholascar to email ISWC list
-- nicholascar to email W3C lists
-- nicholascar to email OGC lists
+- nicholascar to email W3C lists (done)
+- nicholascar to email OGC lists (done)
 - nichoalscar to contact all GitHub repo owners via script
-- nichoalscar check readthedocs
-- ashleysommer create changelog and fill in "Upgrading from RDFLib version 4.X to 5.X"
+- nichoalscar check readthedocs (done)
+- ashleysommer create changelog and fill in "Upgrading from RDFLib version 4.X to 5.X" (done)
