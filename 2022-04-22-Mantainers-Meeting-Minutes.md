@@ -79,5 +79,4 @@
 - Next releases around 2022-06-15? See: https://github.com/RDFLib/rdflib/milestone/12
 
 ## Meeting Schedule
-- Monthly meetings?
-- 
+- Probably Monthly meetings, Natanael invites
