@@ -10,7 +10,7 @@
 1. JSON-LD
 1. Dataset ConjunctiveGraph rework
 1. Merge dependabot PRs
-1. General Release Plans/Timelines for 7.0 release
+1. General Release Plans/Timelines for 6.2.0 and 7.0.0 release
 1. Agenda/Meeting Schedule
 1. General Discussion and general questions
 
@@ -21,7 +21,7 @@ Graham has a local branch that resolves the merge conflicts of #1385. He will pu
 
 ### JSON-LD
 Migrate to https://github.com/digitalbazaar/pyld as json-ld library in order to get JSON-LD 1.1 features.
-pyal is abandoned.
+pyld is abandoned.
 
 ### Dataset ConjunctiveGraph rework
 [#1814](https://github.com/RDFLib/rdflib/pull/1814) is closed but 
@@ -32,9 +32,12 @@ pyal is abandoned.
 
 both look good, so they are merged.
 
-### General Release Plans/Timelines for 7.0 release
-
-https://github.com/RDFLib/rdflib/milestone/12
+### General Release Plans/Timelines for 6.2.0 and 7.0.0 release
 
 https://github.com/RDFLib/rdflib/issues/1880
+
+No braking changes for the upcoming release.
+
+- 6.2.0: https://github.com/RDFLib/rdflib/milestone/12 (July, 14/15 2022)
+- 7.0.0: https://github.com/RDFLib/rdflib/milestone/13 (maybe October 2022)
 
