@@ -10,9 +10,9 @@
 1. JSON-LD
 1. Dataset ConjunctiveGraph rework
 1. Merge dependabot PRs
+1. General Release Plans/Timelines for 7.0 release
 1. Agenda/Meeting Schedule
 1. General Discussion and general questions
-1. General Release Plans/Timelines for 7.0 release
 
 ## Minutes
 
@@ -31,4 +31,10 @@ pyal is abandoned.
 - https://github.com/RDFLib/rdflib/pull/1975
 
 both look good, so they are merged.
+
+### General Release Plans/Timelines for 7.0 release
+
+https://github.com/RDFLib/rdflib/milestone/12
+
+https://github.com/RDFLib/rdflib/issues/1880
 
