@@ -41,3 +41,5 @@ No braking changes for the upcoming release.
 - 6.2.0: https://github.com/RDFLib/rdflib/milestone/12 (July, 14/15 2022)
 - 7.0.0: https://github.com/RDFLib/rdflib/milestone/13 (maybe October 2022)
 
+
+graham mentioned.: 20th anniversary of RDFLib is this year
