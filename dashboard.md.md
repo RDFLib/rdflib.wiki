@@ -22,6 +22,10 @@ This page contains badges and links to ranking sites.
 [![Open Source Helpers](https://www.codetriage.com/rdflib/rdflib/badges/users.svg)](https://www.codetriage.com/rdflib/rdflib)
 
 
+## OpenHub
+
+[![OpenHub-Status](https://www.openhub.net/p/rdflib/widgets/project_thin_badge?format=gif)](https://www.openhub.net/p/rdflib?ref=Thin+badge)
+
 ## repology.org
 
 [![Packaging status](https://repology.org/badge/tiny-repos/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
