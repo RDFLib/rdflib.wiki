@@ -1,1 +1,2 @@
 - [Reviewers](reviewers.md)
+- [Badges](badges.md)
