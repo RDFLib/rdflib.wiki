@@ -26,6 +26,11 @@ This page contains badges and links to ranking sites.
 
 [![OpenHub-Status](https://www.openhub.net/p/rdflib/widgets/project_thin_badge?format=gif)](https://www.openhub.net/p/rdflib?ref=Thin+badge)
 
+## isitmaintained.com
+
+[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/RDFLib/rdflib.svg)](http://isitmaintained.com/project/RDFLib/rdflib "Average time to resolve an issue")
+[![Percentage of issues still open](http://isitmaintained.com/badge/open/RDFLib/rdflib.svg)](http://isitmaintained.com/project/RDFLib/rdflib "Percentage of issues still open")
+
 ## repology.org
 
 [![Packaging status](https://repology.org/badge/tiny-repos/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
