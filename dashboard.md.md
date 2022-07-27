@@ -13,6 +13,8 @@ This page contains badges and links to ranking sites.
 
 [![GitHub](https://img.shields.io/github/license/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/blob/master/LICENSE)
 
+[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/releases)
+
 ## readthedocs.org
 
 [![Documentation Status](https://readthedocs.org/projects/rdflib/badge/?version=latest)](https://rdflib.readthedocs.io/en/latest/?badge=latest)
