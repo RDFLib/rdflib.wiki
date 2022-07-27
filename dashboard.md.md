@@ -8,6 +8,10 @@ This page contains badges and links to ranking sites.
 
 [![GitHub stars](https://img.shields.io/github/stars/RDFLib/rdflib.svg)](https://github.com/RDFLib/rdflib/stargazers)
 
+[![GitHub contributors](https://img.shields.io/github/contributors/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/graphs/contributors)
+
+
+[![GitHub](https://img.shields.io/github/license/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/blob/master/LICENSE)
 
 ## readthedocs.org
 
