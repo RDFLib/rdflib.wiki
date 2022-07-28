@@ -29,6 +29,13 @@ This page contains badges and links to ranking sites.
 [![PyPI](https://img.shields.io/pypi/v/rdflib.svg)](https://pypi.python.org/pypi/rdflib)
 [![PyPI](https://img.shields.io/pypi/pyversions/rdflib.svg)](https://pypi.python.org/pypi/rdflib)
 
+## pepy.tech
+
+[![Downloads](https://pepy.tech/badge/rdflib)](https://pepy.tech/project/rdflib)
+[![Downloads](https://pepy.tech/badge/rdflib/month)](https://pepy.tech/project/rdflib)
+[![Downloads](https://pepy.tech/badge/rdflib/week)](https://pepy.tech/project/rdflib)
+
+
 ## matrix.org
 
 [![Matrix](https://img.shields.io/matrix/rdflib:matrix.org?label=matrix.org%20chat)](https://matrix.to/#/#RDFLib_rdflib:gitter.im)
