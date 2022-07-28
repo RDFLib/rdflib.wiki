@@ -81,3 +81,8 @@ This page contains badges and links to ranking sites.
 [![latest packaged version(s)](https://repology.org/badge/latest-versions/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
+
+## Other
+
+- https://pypistats.org/packages/rdflib
+- https://hugovk.github.io/top-pypi-packages/
