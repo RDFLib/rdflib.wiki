@@ -7,3 +7,5 @@ For people inside the RDFLib GitHub organization use [@RDFLib/core-reviewers](ht
 ## List of people
 
 - [@mielvds](https://github.com/mielvds)
+- [@ajnelson-nist ](https://github.com/ajnelson-nist): Tagged sometimes for type hint reviews
+
