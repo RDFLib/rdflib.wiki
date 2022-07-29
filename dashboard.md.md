@@ -30,7 +30,7 @@ This page contains badges and links to ranking sites.
 
 ## zenodo.org
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6845246.svg)](https://doi.org/10.5281/zenodo.6845246)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6845245.svg)](https://doi.org/10.5281/zenodo.6845245)
 
 
 ## pepy.tech
