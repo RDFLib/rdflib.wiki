@@ -23,11 +23,15 @@ This page contains badges and links to ranking sites.
 
 [![Coveralls branch](https://img.shields.io/coveralls/RDFLib/rdflib/master.svg)](https://coveralls.io/r/RDFLib/rdflib?branch=master)
 
-
 ## pypi
 
 [![PyPI](https://img.shields.io/pypi/v/rdflib.svg)](https://pypi.python.org/pypi/rdflib)
 [![PyPI](https://img.shields.io/pypi/pyversions/rdflib.svg)](https://pypi.python.org/pypi/rdflib)
+
+## zenodo.org
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6845246.svg)](https://doi.org/10.5281/zenodo.6845246)
+
 
 ## pepy.tech
 
