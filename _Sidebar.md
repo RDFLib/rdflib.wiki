@@ -1,2 +1,3 @@
 - [Reviewers](reviewers.md)
 - [Dashboard](dashboard.md)
+- [Wishlist](wishlist.md)
