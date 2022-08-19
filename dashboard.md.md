@@ -6,14 +6,15 @@ This page contains badges and links to ranking sites.
 
 [![Build Status](https://github.com/RDFLib/rdflib/actions/workflows/validate.yaml/badge.svg?branch=master)](https://github.com/RDFLib/rdflib/actions?query=branch%3Amaster)
 
-[![GitHub stars](https://img.shields.io/github/stars/RDFLib/rdflib.svg)](https://github.com/RDFLib/rdflib/stargazers)
-
-[![GitHub contributors](https://img.shields.io/github/contributors/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/graphs/contributors)
-
-
-[![GitHub](https://img.shields.io/github/license/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/blob/master/LICENSE)
 
 [![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/releases)
+[![GitHub](https://img.shields.io/github/license/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/blob/master/LICENSE)
+
+[![GitHub stars](https://img.shields.io/github/stars/RDFLib/rdflib.svg)](https://github.com/RDFLib/rdflib/stargazers)
+[![GitHub contributors](https://img.shields.io/github/contributors/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/graphs/contributors)
+[![GitHub issues](https://img.shields.io/github/issues/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/issues)
+[![GitHub Discussions](https://img.shields.io/github/discussions/RDFLib/rdflib)](https://github.com/RDFLib/rdflib/discussions)
+
 
 ## readthedocs.org
 
@@ -79,14 +80,21 @@ This page contains badges and links to ranking sites.
 ![Stack Exchange reputation](https://img.shields.io/stackexchange/stackoverflow/r/rdflib)
 [![Stack Exchange questions](https://img.shields.io/stackexchange/stackoverflow/t/rdflib)](https://stackoverflow.com/questions/tagged/rdflib)
 
+
+## wikimedia
+
+[![Wikipedia: RDFLib](https://img.shields.io/badge/Wikipedia-RDFLib-informational)](https://en.wikipedia.org/wiki/RDFLib)
+[![Wikidata: Q7276224](https://img.shields.io/badge/Wikidata-Q7276224-informational)](https://www.wikidata.org/wiki/Q7276224)
+
+## Other
+
+- https://pypistats.org/packages/rdflib
+- https://hugovk.github.io/top-pypi-packages/
+
+
 ## repology.org
 
 [![Packaging status](https://repology.org/badge/tiny-repos/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
 [![latest packaged version(s)](https://repology.org/badge/latest-versions/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/python:rdflib.svg)](https://repology.org/project/python:rdflib/versions)
-
-## Other
-
-- https://pypistats.org/packages/rdflib
-- https://hugovk.github.io/top-pypi-packages/
